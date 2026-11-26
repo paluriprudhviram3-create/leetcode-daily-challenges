@@ -1,2 +1,3 @@
-# leetcode-daily-challenges
-Daily LeetCode Data Structures &amp; Algorithms Solutions in Java for SDET Interviews
+# Daily Algorithms & Problem Solving in Java
+
+Curated collection of fundamental data structures and algorithmic patterns in Java for SDET and software engineering technical assessments.
